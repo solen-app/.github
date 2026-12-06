@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Solen — Video-first native desktop downloader">
+  <img src="https://raw.githubusercontent.com/solen-app/.github/main/profile/assets/banner.svg" width="100%" alt="Solen — Video-first native desktop downloader">
 </p>
 
 **Solen** is a native cross-platform desktop downloader built in Rust and rendered directly on the GPU with GPUI — no Electron, no web wrapper. Paste any stream, web page, file URL, cURL command, or magnet link into a single entry point to probe qualities, record live broadcasts, sniff streams, and resume downloads reliably across macOS, Windows, and Linux.
